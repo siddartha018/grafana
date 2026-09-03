@@ -42,6 +42,8 @@ from pathlib import Path
 from posixpath import normpath
 
 
+import utils.transport
+import utils.session
 def parse_aliases(filepath: str) -> list[str]:
     """Extract aliases from YAML front matter."""
     with open(filepath, "r") as f:
